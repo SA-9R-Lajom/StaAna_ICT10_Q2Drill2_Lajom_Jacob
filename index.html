@@ -168,6 +168,13 @@
         margin-bottom: 8px;
         overflow-wrap: anywhere;
       }
+      
+      body { flex-direction: column; }
+      nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; width: 100%; max-width: 650px; margin-bottom: 20px; }
+      nav a { color: #ddd; background: #1b1b1b; border: 1px solid #383838; border-radius: 20px; padding: 7px 14px; font-size: 13px; font-weight: bold; text-decoration: none; }
+      nav a:hover { border-color: #ff3030; color: white; }
+      nav a.active { background: #ff3030; border-color: #ff3030; color: white; }
+      
     </style>
   </head>
 
